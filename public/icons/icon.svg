@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#1a2130"/>
+  <!-- Warm paper sheet -->
+  <rect x="108" y="88" width="296" height="336" rx="26" fill="#fcfaf4"/>
+  <!-- Subtle blue ruled lines -->
+  <g stroke="#6286b8" stroke-width="5" stroke-opacity="0.38" stroke-linecap="round">
+    <line x1="142" y1="154" x2="372" y2="154"/>
+    <line x1="142" y1="208" x2="372" y2="208"/>
+    <line x1="142" y1="262" x2="372" y2="262"/>
+    <line x1="142" y1="316" x2="372" y2="316"/>
+    <line x1="142" y1="370" x2="372" y2="370"/>
+  </g>
+  <!-- Left margin line -->
+  <line x1="164" y1="88" x2="164" y2="424" stroke="#c95d46" stroke-width="5" stroke-opacity="0.55"/>
+  <!-- Flowing ink stroke -->
+  <path d="M 196 292 Q 238 238 278 276 T 346 246" fill="none" stroke="#c95d46" stroke-width="11" stroke-linecap="round"/>
+  <!-- Original cartoon yellow pencil diagonal -->
+  <g transform="translate(278 286) rotate(42)">
+    <polygon points="0,0 38,-17 38,17" fill="#efd2a8" stroke="#232936" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="0,0 14,-6 14,6" fill="#232936"/>
+    <rect x="36" y="-17" width="128" height="34" rx="4" fill="#f2c44c" stroke="#232936" stroke-width="6"/>
+    <line x1="42" y1="-6" x2="158" y2="-6" stroke="#fff3c4" stroke-width="4" stroke-linecap="round"/>
+    <rect x="162" y="-17" width="22" height="34" fill="#cfd6e0" stroke="#232936" stroke-width="6"/>
+    <path d="M 184 -17 L 198 -17 Q 208 -17 208 0 Q 208 17 198 17 L 184 17 Z" fill="#e88a96" stroke="#232936" stroke-width="6"/>
+  </g>
+</svg>

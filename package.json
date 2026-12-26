@@ -1,0 +1,35 @@
+{
+  "name": "alkurras",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AlKurras | الكُرّاس — Arabic Digital Notebook & Teaching Board by Infinite Maze Studios",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --pool=forks",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "export:mac": "npm run build && bash scripts/build-mac-app.sh"
+  },
+  "dependencies": {
+    "jspdf": "^2.5.2",
+    "lucide-react": "^0.469.0",
+    "perfect-freehand": "^1.2.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "fake-indexeddb": "^6.0.0",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}
